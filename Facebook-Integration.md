@@ -4,7 +4,7 @@ Start by creating a [developer Facebook account](https://developers.facebook.com
 
 ## WebHook
 
-Everything that happens to your Messenger bot is sent as an event to your WebHook. This is where your code lives, and also the core of your Messenger Platform integration, where you will receive, process, and send messages.
+Everything that happens to your Messenger bot is sent as an event to your WebHook. This is where your code lives, and also the core of your Messenger Platform integration, where you will **receive**, **process**, and **send** messages.
 
 [facebook-echo-bot](https://github.com/jboss-outreach/facebook-echo-bot) serves as WebHook on a certain port. This port must be visible through the internet i.e. It must not be hidden behind a firewall.
 
