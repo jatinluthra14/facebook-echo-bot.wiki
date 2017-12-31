@@ -10,7 +10,7 @@ Everything that happens to your Messenger bot is sent as an event to your WebHoo
 
 ## Setting up the app
 
-Now configure the app by generating an access token for the page you want the bot to work on. An access token is an opaque string that identifies a user, app or Page and can be used by the app to make graph API calls. Configure the app to see your WebHook. There is also a verify token which is a string of your choice. This token makes sure that only Facebook app is communicating with your WebHook. Save the changes to your app.
+Now configure the app by generating an access token for the page you want the bot to work on. An access token is an opaque string that identifies a user, app or Page and can be used by the app to make [Graph API](https://developers.facebook.com/docs/graph-api/) calls. Configure the app to see your WebHook. There is also a verify token which is a string of your choice. This token makes sure that only Facebook app is communicating with your WebHook. Save the changes to your app.
 
 ## Working with Bot
 
