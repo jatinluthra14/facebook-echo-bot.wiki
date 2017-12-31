@@ -1,6 +1,6 @@
 ## Developer Account
 
-Start by creating a [developer Facebook account](https://developers.facebook.com/). Create a new App which includes Facebook's Messenger Product.
+Start by creating a [Facebook Developer account](https://developers.facebook.com/). Create a new App which includes Facebook's Messenger Product.
 
 ## WebHook
 
