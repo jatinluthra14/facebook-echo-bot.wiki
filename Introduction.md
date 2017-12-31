@@ -1,5 +1,3 @@
-# Introduction
-
 Facebook-echo-bot comprises of following components
 ## Maven
 
